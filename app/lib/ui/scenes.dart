@@ -8,8 +8,8 @@ import 'theme.dart';
 
 const roomPhoto = 'assets/scenes/study-room.jpg';
 const classroomPhoto = 'assets/scenes/classroom.jpg';
-const studyCafePhoto = classroomPhoto;
-const studyDeskPhoto = roomPhoto;
+const studyCafePhoto = 'assets/scenes/suohjae-study-hall.jpg';
+const studyDeskPhoto = 'assets/scenes/suohjae-study-desk.jpg';
 
 /// Puts earned books on the shelves in the study-room photograph.
 class PhotoBooksPainter extends CustomPainter {
